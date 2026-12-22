@@ -12,7 +12,7 @@
     width: 36px;
     padding: 0 5px;
     cursor: pointer;
-    transition: .3s;
+    transition: 0.3s;
     user-select: none;
     transform-origin: center;
 }
@@ -48,4 +48,15 @@
 
 .sliderWrapper > .slider::-webkit-scrollbar {
     display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sliderWrapper > .slider {
+        scroll-behavior: auto;
+    }
+
+    .leftArrow,
+    .rightArrow {
+        transition: none;
+    }
 }

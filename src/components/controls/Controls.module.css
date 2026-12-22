@@ -8,30 +8,34 @@
 .overview > div {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 4px;
 }
 
 .overview > div.right {
     flex-direction: row-reverse;
 }
 
-.overview > div > svg {
+.overview button {
+    background: transparent;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+    padding: 9px;
+    display: grid;
+    place-items: center;
+}
+
+.overview button:hover {
+    background: #ffffff18;
+}
+
+.overview svg {
     width: 18px;
     height: 18px;
-    object-fit: contain;
-    cursor: pointer;
 }
 
-.overview > div.right > button {
-    background-color: #00000000;
-    border: none;
-    cursor: pointer;
-    width: 18px;
-    display: flex;
-    align-items: center;
-}
-
-.overview > button > svg {
-    width: 15px;
-    height: 15px;
+.overview p {
+    font-variant-numeric: tabular-nums;
 }
